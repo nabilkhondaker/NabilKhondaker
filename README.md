@@ -80,7 +80,7 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 ## 🌐 connect
 
 - **portfolio**: [nabilkhondaker.github.io](https://nabilkhondaker.github.io/)
-- **codeberg:** [codeberg.org/nabilkd](https://codeberg.org/nabilkd/)
+- **linkedin:** [linkedin.com/in/nabilkd](https://www.linkedin.com/in/nabilkd/)
 - **email**: [nabilk@tuta.io](mailto:nabilk@tuta.io/)
 ---
 
