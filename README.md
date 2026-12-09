@@ -4,8 +4,7 @@
 
 ## 🛠️ tech stack
 
-[![Tech Stack](https://skillicons.dev/icons?i=cpp,python,js,cmake,lua,linux,git,github,vscode,latex&perline=10)](https://skillicons.dev)<br>**computational engineering student | quantitative scientific computing & sciML** | class of 2026 | riverside, ca | 🇧🇩
-
+[![Tech Stack](https://skillicons.dev/icons?i=cpp,python,julia,js,cmake,lua,linux,git,github,vscode,latex&perline=10)](https://skillicons.dev)<br>**computational engineering student | quantitative scientific computing & sciML** | class of 2026 | riverside, ca | 🇧🇩
 ---
 
 ## 🚀 about me
