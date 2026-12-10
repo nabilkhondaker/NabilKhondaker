@@ -57,7 +57,7 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 ## 🔥 featured projects
 
 <details>
-<summary><b>🖱 go to topic</b></summary>
+<summary>🖱 go to topic</summary>
 
 - [computational engineering & scientific computing](#computational-engineering--scientific-computing)
 - [interactive engineering & simulation](#interactive-engineering--simulation)
@@ -65,7 +65,7 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 </details>
 
 <details>
-<summary><b>🖱 go to project</b></summary>
+<summary>🖱 go to project</summary>
 
 - [aigridtwin](#aigridtwin)
 - [continuumlob](#continuumlob)
