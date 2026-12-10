@@ -16,7 +16,7 @@ focused on **computational engineering**, **quantitative scientific computing**,
 
 currently exploring numerical methods, continuum mechanics, stochastic dynamical systems, neural operators, equation discovery, and quantitative financial modeling — building computational frameworks and simulations that connect mathematical theory with complex real-world systems.
 
-*"code is my laboratory. mathematics is my blueprint. simulation is my playground."
+*"code is my laboratory. mathematics is my blueprint. simulation is my playground."*
 
 ---
 
