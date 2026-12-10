@@ -56,48 +56,9 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 
 ## 🔥 featured projects
 
-<details>
-<summary>🖱 go to topic</summary>
-
-- [computational engineering & scientific computing](#computational-engineering--scientific-computing)
-- [interactive engineering & simulation](#interactive-engineering--simulation)
-
-</details>
 
 <details>
-<summary>🖱 go to project</summary>
-
-- [aigridtwin](#aigridtwin)
-- [continuumlob](#continuumlob)
-- [orderflowcontinuum](#orderflowcontinuum)
-- [neuralsde](#neuralsde)
-- [macrodynamics](#macrodynamics)
-- [continuumx](#continuumx)
-- [adaptivemeshmontecarlo](#adaptivemeshmontecarlo)
-- [computationalmechengine](#computationalmechengine)
-- [exchangelab](#exchangelab)
-- [equationfoundry](#equationfoundry)
-- [veritaslab](#veritaslab)
-- [climatesim](#climatesim)
-- [aifailureinvestigator](#aifailureinvestigator)
-- [vehicledynamicsim](#vehicledynamicsim)
-- [feagenerative](#feagenerative)
-- [microgridsim](#microgridsim)
-- [renewableenergysim](#renewableenergysim)
-- [pidcontrolsim](#pidcontrolsim)
-- [aicybersecuritylab](#aicybersecuritylab)
-- [neural-ik](#neural-ik)
-- [cfdsolve](#cfdsolve)
-- [mechgenpro](#mechgenpro)
-- [feaplayground2d](#feaplayground2d)
-- [robosim](#robosim)
-- [kinematicsjs](#kinematicsjs)
-- [tabletopplanararm](#tabletopplanararm)
-
-</details>
-
-<details>
-<summary><strong>computational engineering & scientific computing</strong></summary>
+<summary><strong>⚙️ computational engineering & scientific computing</strong></summary>
 
 <a id="aigridtwin"></a>
 - **[aigridtwin](https://github.com/nabilkhondaker/aigridtwin)** — an ai infrastructure and electrical-grid digital twin exploring the relationship between computational demand and physical infrastructure. couples data-center workloads with power-system constraints, grid capacity, and thermal behavior to investigate how expanding ai infrastructure interacts with finite energy resources.
@@ -181,10 +142,8 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 
 </details>
 
----
-
 <details>
-<summary><strong>interactive engineering & simulation</strong></summary>
+<summary><strong>🦾 interactive engineering & simulation</strong></summary>
 
 <a id="cfdsolve"></a>
 - **[cfdsolve](https://github.com/nabilkhondaker/cfdsolve)** — an interactive browser-based computational fluid dynamics project using the lattice boltzmann method. explores fluid behavior and fluid–structure interaction through numerical simulation, with an interface for visualizing the resulting physical dynamics.
