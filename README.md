@@ -10,45 +10,58 @@
 
 ## 🚀 about me
 
-bangladeshi-american 16-year-old valedictorian turning physics into interactive simulations. computational mechanics, robotics, and engineering/science fanatic.
-deeply focused on **computational mechanics**, **robotics**, **finite element analysis**, and **generative design**.  
+bangladeshi-american computational engineering student, valedictorian, and engineering/science enthusiast fascinated by turning mathematical models into computational systems.
 
-currently building toward **scientific computing & SciML** — custom FEA/CFD, generative design, physics-informed ML, and sim-to-physical systems (plus select quant finance).
+focused on **computational engineering**, **quantitative scientific computing**, **computational mechanics**, and **scientific machine learning (SciML)**.
 
-*"code is my cad tool, simulation is my playground."*
+currently exploring numerical methods, continuum mechanics, stochastic dynamical systems, neural operators, equation discovery, and quantitative financial modeling — building computational frameworks and simulations that connect mathematical theory with complex real-world systems.
+
+*"code is my laboratory. mathematics is my blueprint. simulation is my playground."
 
 ---
 
 ## 🛠️ skills
 
 <details>
-<summary>mechanical + computational</summary>
+<summary>⚙️ computational engineering & numerical methods</summary>
 
-- cad & generative design
-- finite element analysis (fea)
-- kinematics & robotic simulation
-- computational fluid dynamics (cfd)
-- topology optimization
-- real-time physics engines
-
-</details>
-
-<details>
-<summary>mechatronics & exploring</summary>
-
-- robotics & control systems
-- sensors, actuators & computer vision
-- basic electronics & embedded concepts
-- system integration (mech + software)
+- computational mechanics & continuum modeling
+- finite element analysis (fea) & nonlinear material modeling
+- numerical pde methods & discretization
+- computational fluid dynamics (cfd) & lattice boltzmann methods
+- numerical optimization & topology optimization
+- stochastic simulation & monte carlo methods
+- numerical integration, solver development & verification
+- dynamical systems & control theory
+- adaptive meshes & computational simulation
 
 </details>
 
 <details>
-<summary>core tech</summary>
+<summary>🧠 quantitative computing & scientific machine learning</summary>
 
-- javascript/typescript • python • c++
-- html/css • lua
-- webgl • canvas • opencv
+- scientific machine learning (sciml)
+- neural differential equations & neural sdes
+- neural operators (fno & deeponet)
+- stochastic differential equations & regime-dependent modeling
+- quantitative modeling & financial mathematics
+- market microstructure & limit-order-book simulation
+- system identification & equation discovery (sindy)
+- numerical optimization & statistical calibration
+- computational experimentation & model validation
+
+</details>
+
+<details>
+<summary>💻 programming & computational technologies</summary>
+
+- **languages:** c++ (c++17/20) • python • julia • javascript • lua
+- **numerical computing:** numerical solvers • scientific simulation • monte carlo
+- **computational frameworks:** finite elements • sph • fem • pde discretization
+- **scientific ml:** neural networks • neural operators • stochastic modeling
+- **interactive computing:** webgl • glsl • canvas • browser-based visualization
+- **engineering technologies:** opencv • robotics • inverse kinematics • pid control
+- **development:** cmake • git • linux
 
 </details>
 
@@ -178,10 +191,11 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 ## 🌐 connect
 
 - **portfolio**: [nabilkhondaker.github.io](https://nabilkhondaker.github.io/)
-- **linkedin:** [linkedin.com/in/nabilkd](https://www.linkedin.com/in/nabilkd/)
-- **email**: [nabilk@tuta.io](mailto:nabilk@tuta.io/)
+- **linkedin**: [linkedin.com/in/nabilkd](https://www.linkedin.com/in/nabilkd/)
+- **email**: [nabilk@tuta.io](mailto:nabilk@tuta.io)
+
 ---
 
-made with ❤️ & simulations ⚙️
+made with ❤️, mathematics 📐 & simulations ⚙️
 
-*(more electrical/mechatronics projects coming soon — stay tuned)*
+*(exploring the intersection of computational engineering, scientific computing & SciML — more experiments ahead.)*
