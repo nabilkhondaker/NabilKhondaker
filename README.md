@@ -96,7 +96,8 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 
 </details>
 
-### computational engineering & scientific computing
+<details>
+<summary><strong>computational engineering & scientific computing</strong></summary>
 
 <a id="aigridtwin"></a>
 - **[aigridtwin](https://github.com/nabilkhondaker/aigridtwin)** — an ai infrastructure and electrical-grid digital twin exploring the relationship between computational demand and physical infrastructure. couples data-center workloads with power-system constraints, grid capacity, and thermal behavior to investigate how expanding ai infrastructure interacts with finite energy resources.
@@ -178,9 +179,12 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 - **[neural-ik](https://github.com/nabilkhondaker/neural-ik)** — a robotics research environment comparing neural, analytical, and numerical inverse-kinematics approaches. investigates alternative methods for solving robotic joint configurations and evaluating their behavior across different kinematic scenarios.
   - 📚 **stack:** python 100.0%
 
+</details>
+
 ---
 
-### interactive engineering & simulation
+<details>
+<summary><strong>interactive engineering & simulation</strong></summary>
 
 <a id="cfdsolve"></a>
 - **[cfdsolve](https://github.com/nabilkhondaker/cfdsolve)** — an interactive browser-based computational fluid dynamics project using the lattice boltzmann method. explores fluid behavior and fluid–structure interaction through numerical simulation, with an interface for visualizing the resulting physical dynamics.
@@ -205,6 +209,8 @@ currently building toward **scientific computing & SciML** — custom FEA/CFD, g
 <a id="tabletopplanararm"></a>
 - **[tabletopplanararm](https://github.com/nabilkhondaker/tabletopplanararm)** — a physical two-link planar robotic-arm project combining robotics, computer vision, and autonomous motion. integrates visual tracking with trajectory prediction and interception to connect computational kinematics with a real-world mechanical system.
   - 📚 **stack:** python 60.8% · html 18.4% · css 16.7% · javascript 4.1%
+
+</details>
 
 ![Top Languages](https://gitglance-eight.vercel.app/api/bars?username=nabilkhondaker&style=aurora&theme=dracula)
 
